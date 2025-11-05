@@ -1,0 +1,60 @@
+.todoButtonsContainer {
+	display: flex;
+	flex-direction: column;
+	margin-left: 30px;
+	gap: 30px;
+}
+
+.editButton {
+	position: relative;
+	width: 30px;
+	height: 30px;
+	padding: 0;
+	border: none;
+	background: none;
+	cursor: pointer;
+}
+
+.editButton:hover {
+	opacity: 50%;
+}
+
+.todoEditIcon {
+	display: block;
+  	position: absolute;
+  	top: 0;
+  	left: 0;
+  	width: 100%;
+  	height: 100%;
+	background-image: url('../../../public/free-icon-edit-tools-9800979.png');
+  	background-size: cover;
+  	background-repeat: no-repeat;
+  	background-position: center;
+}
+
+.deleteButton {
+	position: relative;
+	width: 25px;
+	height: 25px;
+	padding: 0;
+	border: none;
+	background: none;
+	cursor: pointer;
+}
+
+.deleteButton:hover {
+	opacity: 50%;
+}
+
+.todoDeleteIcon {
+	display: block;
+  	position: absolute;
+  	top: 0;
+  	left: 0;
+  	width: 100%;
+  	height: 100%;
+	background-image: url('../../../public/free-icon-cross-18113962.png');
+  	background-size: cover;
+  	background-repeat: no-repeat;
+  	background-position: center;
+}

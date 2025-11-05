@@ -1,0 +1,106 @@
+.todoControlPanelContainer {
+	display: flex;
+	flex-direction: column;
+	width: 100%;
+}
+
+.todoTextInputContainer {
+	display: flex;
+	flex-direction: row;
+	width: 100%;
+	gap: 20px;
+	margin-bottom: 20px;;
+}
+
+.todoTextInput {
+	width: 77.5%;
+	box-sizing: border-box;
+	margin-top: 24px;
+	padding: 12px 14px;
+	border-radius: 8px;
+	border: 1px solid #cbd5e1;
+	font-size: 15px;
+	color: #1e293b;
+	background-color: #f9fafb;
+	outline: none;
+}
+
+.todoTextInputButtonsContainer {
+	display: flex;
+	flex-direction: row;
+	gap: 20px;
+}
+
+.addItemButton {
+	min-width: 140px;
+	background-color: #c7d8ee;
+	color: #ffffff;
+	font-weight: 600;
+	border: none;
+	border-radius: 8px;
+	padding: 12px;
+	font-size: 15px;
+	cursor: pointer;
+	margin-top: 24px;
+}
+
+.addItemButton:hover:not(:disabled) {
+	background-color: #9bb0cd;
+	box-shadow: #8295af;
+}
+
+.addItemButton:disabled {
+	background-color: #cbd5e1;
+	color: #475569;
+	cursor: not-allowed;
+	box-shadow: none;
+}
+
+.addItemButton:focus {
+	outline: none;
+	border: 0.5px solid #475569;
+}
+
+.sortButton {
+	position: relative;
+	width: 38px;
+	height: 38px;
+	margin-top: 2px;
+	padding: 0;
+	border: none;
+	background: none;
+	cursor: pointer;
+}
+
+.sortButton:hover {
+	opacity: 50%;
+}
+
+.sortButtonIcon {
+	display: block;
+  	position: absolute;
+  	top: 0;
+  	left: 0;
+  	width: 100%;
+  	height: 100%;
+	margin-top: 24px;
+	background-image: url('../../../public/free-icon-sort.png');
+  	background-size: cover;
+  	background-repeat: no-repeat;
+  	background-position: center;
+}
+
+.todoSearchInput {
+	width: 100%;
+	box-sizing: border-box;
+	margin-bottom: 40px;
+	padding: 12px 14px;
+	border-radius: 8px;
+	border: 1px solid #cbd5e1;
+	font-size: 15px;
+	color: #1e293b;
+	background-color: #f9fafb;
+	outline: none;
+}
+
+

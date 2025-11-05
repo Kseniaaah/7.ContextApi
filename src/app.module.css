@@ -1,0 +1,18 @@
+.appContainer {
+	display: flex;
+	flex-direction: column;
+	min-height: 100vh;
+	align-items: center;
+	padding: 32px;
+	background-color: #f5f7fb;
+	border-radius: 12px;
+	width: 100%;
+	max-width: 750px;
+	height: 100%;
+	margin: 40px auto;
+}
+
+.appHeading {
+	font-size: 28px;
+	color: #1e293b;
+}
